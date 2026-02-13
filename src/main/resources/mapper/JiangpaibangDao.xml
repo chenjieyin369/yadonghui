@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.cl.dao.JiangpaibangDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.cl.entity.JiangpaibangEntity" id="jiangpaibangMap">
+        <result property="cansaiduiwu" column="cansaiduiwu"/>
+        <result property="jinpai" column="jinpai"/>
+        <result property="yinpai" column="yinpai"/>
+        <result property="tongpai" column="tongpai"/>
+        <result property="zongshu" column="zongshu"/>
+        <result property="zongpaiming" column="zongpaiming"/>
+    </resultMap>
+
+    <select id="selectListView"
+		resultType="com.cl.entity.view.JiangpaibangView" >
+
+		SELECT  jiangpaibang.* FROM jiangpaibang  jiangpaibang 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.cl.entity.view.JiangpaibangView" >
+		SELECT * FROM jiangpaibang  jiangpaibang <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+</mapper>

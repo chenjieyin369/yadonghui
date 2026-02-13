@@ -1,0 +1,198 @@
+// 冰蓝色系配色方案
+:root {
+  --primary-color: #00B4D8;
+  --primary-light: #90E0EF;
+  --primary-gradient: linear-gradient(135deg, #00B4D8 0%, #90E0EF 100%);
+  --secondary-color: #F8F9FA;
+  --silver-gray: #E9ECEF;
+  --dark-gray: #495057;
+  --accent-color: #FF6B35;
+  --text-color: #212529;
+  --white: #FFFFFF;
+  --shadow: 0 4px 12px rgba(0, 180, 216, 0.15);
+}
+
+/* 全局样式 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Microsoft YaHei', Arial, sans-serif;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* 表单样式 */
+.form-content {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+.table-content {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+.pagination-content {
+  margin-top: 20px;
+  padding-bottom: 20px;
+  text-align: right;
+  display:flex;
+  justify-content: flex-end;
+}
+
+.detail-form-content{
+  background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  .el-input{
+    min-width: 200px;
+    max-width: 600px;
+  }
+}
+
+/* 背景样式 */
+.bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: var(--primary-gradient);
+  opacity: 0.9;
+}
+
+/* 登录表单样式 */
+.login-form {
+  position: absolute;
+  top: 50%;
+  right: 10%;
+  transform: translateY(-50%);
+  width: 400px;
+  background: var(--white);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.h1 {
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* 按钮样式 */
+.btn-login {
+  margin-top: 30px;
+  width: 100%;
+  height: 48px;
+  font-size: 16px;
+  font-weight: bold;
+  background: var(--primary-gradient);
+  border: none;
+  border-radius: 8px;
+  color: var(--white);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 180, 216, 0.3);
+}
+
+/* 卡片样式 */
+.card {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 180, 216, 0.2);
+}
+
+/* 标题样式 */
+.section-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--primary-light);
+}
+
+/* 按钮通用样式 */
+.btn-primary {
+  background: var(--primary-gradient);
+  border: none;
+  border-radius: 6px;
+  color: var(--white);
+  padding: 8px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 180, 216, 0.3);
+}
+
+.btn-accent {
+  background: var(--accent-color);
+  border: none;
+  border-radius: 6px;
+  color: var(--white);
+  padding: 8px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-accent:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .login-form {
+    width: 90%;
+    right: 5%;
+    padding: 30px;
+  }
+  
+  .form-content,
+  .table-content,
+  .detail-form-content {
+    padding: 15px;
+  }
+  
+  .section-title {
+    font-size: 18px;
+  }
+}

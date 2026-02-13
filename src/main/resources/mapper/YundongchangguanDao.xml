@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.cl.dao.YundongchangguanDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.cl.entity.YundongchangguanEntity" id="yundongchangguanMap">
+        <result property="changguanmingcheng" column="changguanmingcheng"/>
+        <result property="changguanleixing" column="changguanleixing"/>
+        <result property="changguantupian" column="changguantupian"/>
+        <result property="richenganpai" column="richenganpai"/>
+        <result property="changguanshebei" column="changguanshebei"/>
+        <result property="changguansheshi" column="changguansheshi"/>
+        <result property="changguanweizhi" column="changguanweizhi"/>
+        <result property="changguanxiangqing" column="changguanxiangqing"/>
+        <result property="storeupnum" column="storeupnum"/>
+    </resultMap>
+
+    <select id="selectListView"
+		resultType="com.cl.entity.view.YundongchangguanView" >
+
+		SELECT  yundongchangguan.* FROM yundongchangguan  yundongchangguan 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.cl.entity.view.YundongchangguanView" >
+		SELECT * FROM yundongchangguan  yundongchangguan <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+</mapper>

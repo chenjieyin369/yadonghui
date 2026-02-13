@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.cl.dao.SaishishipinDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.cl.entity.SaishishipinEntity" id="saishishipinMap">
+        <result property="saishimingcheng" column="saishimingcheng"/>
+        <result property="saishileixing" column="saishileixing"/>
+        <result property="tupian" column="tupian"/>
+        <result property="saishijianjie" column="saishijianjie"/>
+        <result property="saishishipin" column="saishishipin"/>
+        <result property="saishixiangqing" column="saishixiangqing"/>
+        <result property="fabushijian" column="fabushijian"/>
+    </resultMap>
+
+    <select id="selectListView"
+		resultType="com.cl.entity.view.SaishishipinView" >
+
+		SELECT  saishishipin.* FROM saishishipin  saishishipin 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.cl.entity.view.SaishishipinView" >
+		SELECT * FROM saishishipin  saishishipin <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+</mapper>
